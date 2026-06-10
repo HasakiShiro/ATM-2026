@@ -1,0 +1,115 @@
+/* initialise the ELIXIA font */
+@font-face {
+    font-family: 'ELIXIA';
+    src: url('/font/ELIXIA.ttf');
+}
+
+/* load background image of app */
+.root {
+    -fx-background-image: url("/images/pic.png");
+    background-image: url("/images/pic.png");
+}
+
+/* set the font of all text to ELIXIA */
+.root .text {
+    -fx-font-family: "ELIXIA";
+    font-family: "ELIXIA";
+}
+
+.label {
+    -fx-text-fill: white;
+    -fx-font-size: 27;
+    font-size: 27;
+}
+
+.hyperlink {
+    -fx-text-fill: white;
+    -fx-font-size: 19;
+    font-size: 19;
+}
+
+.text-area {
+    /* text-area must re-declare font family, if not will use default font */
+    -fx-font-family: "ELIXIA";
+    font-family: "ELIXIA";
+    -fx-text-fill: white;
+    -fx-font-size: 18;
+    font-size: 18;
+}
+
+.button {
+    -fx-background-color: midnightblue;
+    background-color: midnightblue;
+    -fx-opacity: 0.75;
+    opacity: 0.75;
+    -fx-text-fill: white;
+    -fx-font-size: 18;
+    font-size: 18;
+}
+
+/* on button hover */
+.button:hover {
+    -fx-background-color: dodgerblue  ;
+    background-color: dodgerblue ;
+}
+
+/* on button select */
+.button:focused {
+    -fx-background-color: dodgerblue  ;
+    background-color: dodgerblue ;
+}
+
+.combo-box {
+    -fx-prompt-text-fill: white;
+    -fx-font-size: 25;
+    font-size: 25;
+}
+
+/* on combobox value select */
+.combo-box .list-cell:focused {
+    -fx-font-size: 25;
+    font-size: 25;
+    -fx-text-fill: white;
+}
+
+/* on combobox dropdown */
+.combo-box .list-view .list-cell:focused {
+    -fx-text-fill: black;
+}
+
+.jfx-radio-button {
+    -fx-text-fill: white;
+    -fx-font-size: 25;
+    font-size: 25;
+}
+
+.text-field {
+    /* text-field must re-declare font family, if not will use default font */
+    -fx-font-family: "ELIXIA";
+    font-family: "ELIXIA"; 
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: white;
+    -fx-font-size: 25;
+    font-size: 25;
+}
+
+/* for dialogpane(alert) header-panel.label section */
+.dialog-pane:header .header-panel .label {
+    -fx-background-image: url("/images/pic.png");
+    background-image: url("/images/pic.png");
+    -fx-font-size: 28;
+    font-size: 28;
+}
+
+/* for dialogpane(alert) header-panel section */
+.dialog-pane:header .header-panel {
+    -fx-background-image: url("/images/pic.png");
+    background-image: url("/images/pic.png");
+    
+}
+
+/* for dialogpane(alert) content.label section */
+.dialog-pane > .content.label {
+    -fx-font-size: 20;
+    font-size: 20;
+}

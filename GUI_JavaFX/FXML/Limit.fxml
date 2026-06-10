@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXComboBox?>
+<?import com.jfoenix.controls.JFXTextArea?>
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.LimitController">
+   <children>
+      <Label layoutX="14.0" layoutY="14.0" style="-fx-font-size: 50;" text="Limit">
+         <font>
+            <Font size="33.0" />
+         </font>
+      </Label>
+      <JFXComboBox fx:id="cbLimitAccount" layoutX="170.0" layoutY="70.0" prefWidth="260.0" promptText="Select account" />
+      <JFXComboBox fx:id="cbLTransferLimit" layoutX="170.0" layoutY="140.0" prefWidth="260.0" promptText="Local Transfer Limit" visible="false" />
+      <JFXComboBox fx:id="cbOTransferLimit" layoutX="170.0" layoutY="210.0" prefWidth="260.0" promptText="Overseas Transfer Limit" visible="false" />
+      <JFXButton fx:id="btnLimit" layoutX="239.0" layoutY="280.0" onAction="#changeLimit" style="-fx-background-radius: 5cm; -fx-font-size: 25;" text="Confirm" />
+      <JFXButton fx:id="btnLimitBack" layoutX="520.0" onAction="#switchToSettings" prefHeight="39.0" prefWidth="80.0" style="-fx-font-size: 18;" text="Back">
+         <graphic>
+            <FontAwesomeIconView fill="WHITE" glyphName="SIGN_OUT" />
+         </graphic></JFXButton>
+      <JFXTextArea fx:id="taLimitBox" editable="false" layoutX="148.0" layoutY="335.0" prefHeight="50.0" prefWidth="304.0" />
+   </children>
+</AnchorPane>

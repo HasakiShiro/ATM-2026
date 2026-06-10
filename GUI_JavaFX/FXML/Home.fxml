@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXTextArea?>
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.HomeController">
+   <children>
+      <Label layoutX="14.0" layoutY="14.0" style="-fx-font-size: 50;" text="Home">
+         <font>
+            <Font size="33.0" />
+         </font>
+      </Label>
+      <JFXButton fx:id="btnHomeWithdraw" buttonType="RAISED" contentDisplay="TOP" layoutX="14.0" layoutY="137.0" onAction="#switchToWithdraw" prefHeight="115.0" prefWidth="180.0" style="-fx-font-size: 25;" text="Withdraw" wrapText="true">
+         <graphic>
+            <FontAwesomeIconView fill="WHITE" glyphName="USD" size="40" />
+         </graphic></JFXButton>
+      <JFXButton fx:id="btnHomeDeposit" buttonType="RAISED" contentDisplay="TOP" layoutX="14.0" layoutY="268.0" onAction="#switchToDeposit" prefHeight="115.0" prefWidth="180.0" style="-fx-font-size: 25;" text="Deposit" wrapText="true">
+         <graphic>
+            <FontAwesomeIconView fill="WHITE" glyphName="MONEY" size="40" />
+         </graphic></JFXButton>
+      <JFXButton fx:id="btnHomeTS" buttonType="RAISED" contentDisplay="TOP" layoutX="210.0" layoutY="137.0" onAction="#switchToTransferSelf" prefHeight="115.0" prefWidth="180.0" style="-fx-font-size: 25;" text="Tranfer Self" wrapText="true">
+         <graphic>
+            <FontAwesomeIconView fill="WHITE" glyphName="USER" size="40" />
+         </graphic></JFXButton>
+      <JFXButton fx:id="btnHomeTO" buttonType="RAISED" contentDisplay="TOP" layoutX="210.0" layoutY="268.0" onAction="#switchToTransferOthers" prefHeight="115.0" prefWidth="180.0" style="-fx-font-size: 25;" text="Transfer Others" wrapText="true">
+         <graphic>
+            <FontAwesomeIconView fill="WHITE" glyphName="GROUP" size="40" />
+         </graphic></JFXButton>
+      <JFXButton fx:id="btnHomeTransaction" buttonType="RAISED" contentDisplay="TOP" layoutX="406.0" layoutY="137.0" onAction="#switchToTransaction" prefHeight="115.0" prefWidth="180.0" style="-fx-font-size: 25;" text="Transaction" wrapText="true">
+         <graphic>
+            <FontAwesomeIconView fill="WHITE" glyphName="EXCHANGE" size="40" />
+         </graphic></JFXButton>
+      <JFXButton fx:id="btnHomeAuthen" buttonType="RAISED" contentDisplay="TOP" layoutX="406.0" layoutY="268.0" onAction="#switchToAuthenticatePin" prefHeight="115.0" prefWidth="180.0" style="-fx-font-size: 25;" text="Settings" wrapText="true">
+         <graphic>
+            <FontAwesomeIconView fill="WHITE" glyphName="GEAR" size="40" />
+         </graphic></JFXButton>
+      <JFXTextArea fx:id="taHome" editable="false" layoutX="156.0" layoutY="14.0" prefHeight="100.0" prefWidth="443.0" style="-fx-font-size: 23; -fx-font-weight: bold;" text="Account summary goes here" wrapText="true" />
+   </children>
+</AnchorPane>

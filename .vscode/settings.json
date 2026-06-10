@@ -1,0 +1,22 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "lib/mysql-connector-j-8.0.32.jar",
+        "lib/activation.jar",
+        "lib/mail.jar",
+        "lib/smtp.jar",
+        "lib/javafx-sdk-19.0.2.1/lib/fontawesomefx-commons-9.1.2.jar",
+        "lib/javafx-sdk-19.0.2.1/lib/fontawesomefx-fontawesome-4.7.0-9.1.2.jar",
+        "lib/javafx-sdk-19.0.2.1/lib/javafx.base.jar",
+        "lib/javafx-sdk-19.0.2.1/lib/javafx.controls.jar",
+        "lib/javafx-sdk-19.0.2.1/lib/javafx.fxml.jar",
+        "lib/javafx-sdk-19.0.2.1/lib/javafx.graphics.jar",
+        "lib/javafx-sdk-19.0.2.1/lib/javafx.media.jar",
+        "lib/javafx-sdk-19.0.2.1/lib/javafx.swing.jar",
+        "lib/javafx-sdk-19.0.2.1/lib/javafx.web.jar",
+        "lib/javafx-sdk-19.0.2.1/lib/javafx-swt.jar",
+        "lib/javafx-sdk-19.0.2.1/lib/jfoenix-9.0.1.jar"
+    ],
+    "java.debug.settings.onBuildFailureProceed": true,
+    "java.compile.nullAnalysis.mode": "automatic"
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXComboBox?>
+<?import com.jfoenix.controls.JFXTextArea?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.DeleteAccountController">
+   <children>
+      <Label layoutX="14.0" layoutY="14.0" style="-fx-font-size: 50;" text="Delete Account">
+         <font>
+            <Font size="33.0" />
+         </font>
+      </Label>
+      <JFXComboBox fx:id="cbDeleteAcc" layoutX="179.0" layoutY="100.0" prefWidth="240.0" promptText="Select Account" />
+      <JFXTextField fx:id="tfDeleteAcc" layoutX="179.0" layoutY="180.0" onKeyTyped="#checkDeleteInput" prefWidth="240.0" promptText="Re-enter account number" visible="false" />
+      <JFXButton fx:id="btnDelete" layoutX="240.0" layoutY="280.0" onAction="#deleteAccount" style="-fx-background-radius: 5cm; -fx-font-size: 25;" text="Delete" visible="false" />
+      <JFXButton fx:id="btnDeleteBack" layoutX="520.0" onAction="#switchToSettings" prefHeight="39.0" prefWidth="80.0" style="-fx-font-size: 18;" text="Back">
+         <graphic>
+            <FontAwesomeIconView fill="WHITE" glyphName="SIGN_OUT" />
+         </graphic></JFXButton>
+      <JFXTextArea fx:id="taDeleteBox" editable="false" layoutX="148.0" layoutY="345.0" prefHeight="33.0" prefWidth="304.0" />
+   </children>
+</AnchorPane>

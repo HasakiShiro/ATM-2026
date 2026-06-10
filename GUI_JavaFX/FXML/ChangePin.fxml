@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXPasswordField?>
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.ChangePinController">
+   <children>
+      <Label layoutX="14.0" layoutY="14.0" style="-fx-font-size: 50;" text="Change PIN">
+         <font>
+            <Font size="33.0" />
+         </font>
+      </Label>
+      <JFXPasswordField fx:id="pwCurrent" layoutX="225.0" layoutY="87.0" onKeyTyped="#checkChangePinInput" prefHeight="25.0" prefWidth="150.0" promptText="Current PIN" style="-fx-font-size: 25;" />
+      <JFXPasswordField fx:id="pwNew" layoutX="225.0" layoutY="163.0" onKeyTyped="#checkChangePinInput" prefHeight="25.0" prefWidth="150.0" promptText="New PIN" style="-fx-font-size: 25;" />
+      <JFXPasswordField fx:id="pwConfirmNew" layoutX="225.0" layoutY="239.0" onKeyTyped="#checkChangePinInput" prefHeight="25.0" prefWidth="150.0" promptText="Confirm New Pin" style="-fx-font-size: 25;" />
+      <JFXButton fx:id="btnChangePin" layoutX="239.0" layoutY="334.0" onAction="#changePin" style="-fx-background-radius: 5cm; -fx-font-size: 25;" text="Confirm" />
+      <JFXButton fx:id="btnChangeBack" layoutX="520.0" onAction="#switchToSettings" prefHeight="39.0" prefWidth="80.0" style="-fx-font-size: 18;" text="Back">
+         <graphic>
+            <FontAwesomeIconView fill="WHITE" glyphName="SIGN_OUT" />
+         </graphic></JFXButton>
+   </children>
+</AnchorPane>

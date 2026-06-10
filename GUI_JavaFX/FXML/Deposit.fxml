@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXComboBox?>
+<?import com.jfoenix.controls.JFXTextArea?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.DepositController">
+   <children>
+      <Label layoutX="14.0" layoutY="14.0" style="-fx-font-size: 50;" text="Deposit">
+         <font>
+            <Font size="33.0" />
+         </font>
+      </Label>
+      <JFXComboBox fx:id="cbDepositAccount" layoutX="200.0" layoutY="65.0" prefWidth="200.0" promptText="Select account" />
+      <JFXTextField fx:id="tfDepositAmount" layoutX="200.0" layoutY="115.0" onKeyTyped="#checkDepositInput" prefHeight="25.0" prefWidth="200.0" promptText="Enter Amount" visible="false" />
+      <JFXTextField fx:id="tfDepositMemo" layoutX="200.0" layoutY="165.0" prefHeight="25.0" prefWidth="200.0" promptText="Enter Memo" visible="false" />
+      <Label fx:id="labelDepositBalance" layoutX="200.0" layoutY="215.0" style="-fx-text-fill: black;" text="Balance:" visible="false" />
+      <JFXTextField fx:id="tfDepositBalance" editable="false" layoutX="200.0" layoutY="240.0" prefHeight="25.0" prefWidth="200.0" text="500" visible="false" />
+      <JFXButton fx:id="btnDeposit" layoutX="239.0" layoutY="295.0" onAction="#deposit" style="-fx-background-radius: 5cm; -fx-font-size: 25;" text="Confirm" visible="false" />
+      <JFXButton fx:id="btnDepositBack" layoutX="520.0" onAction="#switchToHome" prefHeight="39.0" prefWidth="80.0" style="-fx-font-size: 18;" text="Back">
+         <graphic>
+            <FontAwesomeIconView fill="WHITE" glyphName="SIGN_OUT" />
+         </graphic></JFXButton>
+      <JFXTextArea fx:id="taDepositBox" editable="false" layoutX="75.0" layoutY="345.0" prefHeight="25.0" prefWidth="450.0" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXPasswordField?>
+<?import com.jfoenix.controls.JFXTextArea?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.CreateAndLoginController">
+   <children>
+      <AnchorPane fx:id="loginLayer" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-font-family: &quot;ELIXIA&quot;;">
+         <children>
+            <Label fx:id="labelTitleLogin" layoutX="256.0" layoutY="14.0" style="-fx-font-size: 50;" text="Login">
+               <font>
+                  <Font size="33.0" />
+               </font>
+            </Label>
+            <JFXTextField fx:id="tfUuid" layoutX="350.0" layoutY="140.0" onKeyTyped="#checkLoginInput" prefWidth="150.0" promptText="User ID" />
+            <JFXPasswordField fx:id="pwPin" layoutX="350.0" layoutY="200.0" onKeyTyped="#checkLoginInput" prefWidth="150.0" promptText="PIN" />
+            <JFXButton fx:id="btnLogin" layoutX="370.0" layoutY="295.0" onAction="#loginToHome" prefHeight="52.0" prefWidth="110.0" style="-fx-background-radius: 5cm; -fx-font-size: 25;" text="Login" />
+            <Hyperlink fx:id="hlForgot" layoutX="370.0" layoutY="254.0" onAction="#switchToResetPin" text="Forgot Your PIN" textAlignment="CENTER" />
+            <JFXTextArea fx:id="labelLogin" editable="false" layoutX="273.0" layoutY="345.0" prefHeight="25.0" prefWidth="304.0" />
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="createLayer" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-font-family: &quot;ELIXIA&quot;;" stylesheets="@../app/application.css" visible="false">
+         <children>
+            <Label layoutX="14.0" layoutY="14.0" style="-fx-font-size: 50;" text="Create">
+               <font>
+                  <Font size="33.0" />
+               </font>
+            </Label>
+            <JFXTextField fx:id="tfCreateFn" layoutX="100.0" layoutY="80.0" prefHeight="25.0" prefWidth="150.0" promptText="First Name" style="-fx-text-fill: white; -fx-prompt-text-fill: white; -fx-font-size: 20;" />
+            <JFXTextField fx:id="tfCreateLn" layoutX="100.0" layoutY="127.0" prefHeight="25.0" prefWidth="150.0" promptText="Last Name" style="-fx-text-fill: white; -fx-prompt-text-fill: white; -fx-font-size: 20;" />
+            <JFXTextField fx:id="tfCreateEmail" layoutX="100.0" layoutY="174.0" prefHeight="25.0" prefWidth="150.0" promptText="Email" style="-fx-text-fill: white; -fx-prompt-text-fill: white; -fx-font-size: 20;" />
+            <JFXPasswordField fx:id="pwCreatePin" layoutX="100.0" layoutY="221.0" onKeyTyped="#checkCreateInput" prefHeight="25.0" prefWidth="150.0" promptText="PIN" style="-fx-text-fill: white; -fx-prompt-text-fill: white; -fx-font-size: 20;" />
+            <JFXButton fx:id="btnCreateOtp" layoutX="175.0" layoutY="273.0" onAction="#sendCreateOtp" prefHeight="30.0" prefWidth="80.0" style="-fx-background-radius: 5cm; -fx-font-size: 20;" text="Get OTP" />
+            <JFXTextField fx:id="tfCreateOtp" disable="true" layoutX="100.0" layoutY="268.0" onKeyTyped="#checkCreateInput" prefHeight="43.0" prefWidth="70.0" promptText="OTP" style="-fx-font-size: 20;" />
+            <JFXButton fx:id="btnCreateRegister" buttonType="RAISED" disable="true" layoutX="120.0" layoutY="334.0" onAction="#register" opacity="0.85" prefHeight="52.0" prefWidth="110.0" style="-fx-opacity: 0.4; -fx-font-size: 25; -fx-background-radius: 5cm;" text="Register" />
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="sliderLayer" prefHeight="400.0" prefWidth="250.0" style="-fx-background-color: rgb(20, 20, 90);">
+         <children>
+            <Label fx:id="sliderToCreate1" layoutX="42.0" layoutY="52.0" style="-fx-font-weight: bold;" text="Good Day, Banker !" textAlignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+            <Label fx:id="sliderToCreate2" layoutX="25.0" layoutY="105.0" prefWidth="200.0" style="-fx-font-size: 20;" text="Just started your journey with us? We'll guide you through here!" textAlignment="CENTER" wrapText="true" />
+            <JFXButton fx:id="sliderToCreate3" buttonType="RAISED" layoutY="200.0" onAction="#slideToCreate" opacity="0.85" prefHeight="52.0" prefWidth="116.0" style="-fx-font-size: 25; -fx-background-radius: 5cm; -fx-border-radius: 5cm; -fx-border-color: white;" text="Register" AnchorPane.leftAnchor="67.0" AnchorPane.rightAnchor="67.0" />
+            <Label fx:id="sliderToLogin1" layoutX="50.0" layoutY="52.0" style="-fx-font-weight: bold;" text="Welcome Back!" textAlignment="CENTER" visible="false">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+            <Label fx:id="sliderToLogin2" layoutX="25.0" layoutY="110.0" prefWidth="200.0" style="-fx-font-size: 20;" text="Already our user? Click below to login now!" textAlignment="CENTER" visible="false" wrapText="true" />
+            <JFXButton fx:id="sliderToLogin3" buttonType="RAISED" layoutY="200.0" onAction="#slideToLogin" opacity="0.85" prefHeight="52.0" prefWidth="116.0" style="-fx-font-size: 25; -fx-background-radius: 5cm; -fx-border-radius: 5cm; -fx-border-color: white;" text="Login" visible="false" AnchorPane.leftAnchor="67.0" AnchorPane.rightAnchor="67.0" />
+            <ImageView fitHeight="60.0" fitWidth="100.0" layoutX="95.0" layoutY="300.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/fullytransparentLogo.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

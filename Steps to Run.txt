@@ -1,0 +1,21 @@
+VSCode -> Run and Debug -> Select ATM Server + Base -> Click Run button
+
+UserID 078007
+PIN 111111
+
+
+
+
+
+
+
+
+old:
+<< Cleans Old ATM Processes >>
+Get-CimInstance Win32_Process -Filter "name='java.exe'" | Where-Object { $_.CommandLine -match '\sBase(\s|$)' -or $_.CommandLine -match 'app\.Server' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force }
+
+<< Run Server >>
+java -cp "GUI_JavaFX;lib/*;lib/javafx-sdk-19.0.2.1/lib/*" app.Server
+
+<< Run Base >>
+java --module-path "lib/javafx-sdk-19.0.2.1/lib" --add-modules javafx.controls,javafx.fxml,javafx.media -cp "GUI_JavaFX;lib/*;lib/javafx-sdk-19.0.2.1/lib/*" Base
